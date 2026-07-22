@@ -1,0 +1,6 @@
+{
+  "name": "AI Campus Marketplace",
+  "description": "A single-page campus marketplace for college students to buy and sell used books, cycles, electronics, and hostel gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
